@@ -10,3 +10,5 @@ class Config:
     #rodzaj bazy
 
     #.env -> chowam w tytm pliku klucze
+
+    WEATHER_FILE = os.getenv("ENV_WEATHER_FILE")

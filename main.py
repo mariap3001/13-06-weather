@@ -1,12 +1,35 @@
 import time
 from services.openweather_api import get_weather
+from services.excel_files import save_file, read_file
 
+
+# data_from_file = read_file()
+# print(data_from_file)
 
 while True:
     weather_record = get_weather()
-    print(weather_record)
+    save_file([weather_record])
+    print("Pobrano informacje")
+    time.sleep(10)
 
-    time.sleep(15)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 #żeby było coś powtarzane co jakiś czas -> pętla while
 #odpalam dane z poziomu maina (odswiezanie), zaczytuje dane z "importweather_api"

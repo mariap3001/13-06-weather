@@ -25,7 +25,6 @@ def get_weather():
 
 
     except:
-
         print("Błąd")
 
 
